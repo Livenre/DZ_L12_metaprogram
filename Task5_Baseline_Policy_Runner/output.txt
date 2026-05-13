@@ -1,0 +1,17 @@
+-_-_- BASELINE POLICY REPORT -_-_-
+
+Run Mode: scan --full
+Total Findings in Code: 4
+Findings in Baseline: 0
+NEW Findings to review: 4
+
+-_-_- New Findings List -_-_-
+
+1) SEC101 | ERROR | identity.cs | Sensitive field 'studentId' logged.
+2) CON201 | WARNING | identity.cs | Extra state 'Suspended' found in enum.
+3) CON201 | WARNING | identity.cs | Extra state 'Auditing' found in enum.
+4) GEN310 | ERROR | identity.cs | Manual hotfix detected in generated code.
+
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-
+
+FAIL - Знайдено 2 НОВИХ ERROR. СІ заблоковано.

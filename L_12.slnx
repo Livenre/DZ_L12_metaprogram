@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Task1_Unsafe_Logging_Detector/Task1_Unsafe_Logging_Detector.csproj" />
+  <Project Path="Task2_State_Enum_Consistency/Task2_State_Enum_Consistency.csproj" />
+  <Project Path="Task3_Forbidden_Manual_Region/Task3_Forbidden_Manual_Region.csproj" />
+  <Project Path="Task4_Rule_Aggregator_+_CI_Summary/Task4_Rule_Aggregator_+_CI_Summary.csproj" Id="955bbd54-a499-4628-907f-25ea9bf735d5" />
+  <Project Path="Task5_Baseline_Policy_Runner/Task5_Baseline_Policy_Runner.csproj" Id="a91d10bb-7a70-4eac-9c4b-774777657229" />
+</Solution>

@@ -1,0 +1,2 @@
+SEC101 | ERROR | identity.cs | Sensitive field 'studentId' logged.
+CON201 | WARNING | identity.cs | Extra state 'Suspended' found in enum.

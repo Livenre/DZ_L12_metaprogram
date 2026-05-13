@@ -1,0 +1,3 @@
+SEC101 | ERROR | unsafe_payment.cs | Sensitive field 'cardNumber' logged.
+SEC101 | ERROR | unsafe_payment.cs | Sensitive field 'cvv' logged.
+SEC101 | ERROR | unsafe_payment.cs | Sensitive field 'token' logged.

@@ -1,0 +1,2 @@
+CON201 | ERROR | delivery_states_enum.cs | State '2Pack' missing in enum.
+CON201 | WARNING | delivery_states_enum.cs | Extra state 'Returned' found in enum.

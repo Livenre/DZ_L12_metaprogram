@@ -1,0 +1,1 @@
+GEN310 | ERROR | modified_ticket.cs | Custom logic should be placed in a handwritten extension file, not inside the auto-sync region.
